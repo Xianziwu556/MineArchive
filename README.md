@@ -25,10 +25,11 @@
 - 在主菜单中，点击 UI 按钮可跳转到下一个界面，如需返回，双指点击即可返回上一级菜单。
 - 在解谜过程中，双指点击即可调出菜单，同理，双指点击返回游戏。
 - 在解谜过程中的主菜单，有导出日志功能（不过不怎么完善），你可以在此查看日志，查询崩溃来源。
+- 在存档、语言选择、设置这些页面，手指往下滑到UI底部，可往自动往下翻，反之，向上
 - 在设置中，有开发人员选项，打开后，游戏右上方会出现一个绿色按钮。
-  "上帝模式" 可避免崩溃。
-  "F3 HUD 功能" 可以查看游戏数据。
-  （FPS 帧率显示有问题：游戏正常帧率为 60，但由于我加了一个帧率限制，限制正常，但 FPS 仍显示 60，我能力有限，无法解决这个 BUG）
+   - "上帝模式" 可避免崩溃。
+   - "F3 HUD 功能" 可以查看游戏数据。
+     - （FPS 帧率显示有问题：游戏正常帧率为 60，但由于我加了一个帧率限制，限制正常，但 FPS 仍显示 60，我能力有限，无法解决这个 BUG）
 
 ## 4. 游戏玩法
 你需要在特定房间中获取道具，然后出逃。
@@ -38,31 +39,26 @@
 ## 5. 文件说明
 该安装包后缀为 .apk 文件，没有签名校验，安装后，游戏名称为：MineArchive（群主是猫娘!!!）
 
-assets/www/ 这个路径是整个游戏的根目录，存放着：加载动画、图片文件、音频文件、JS 脚本、地图文件，以及 index.html 文件和语言文件。
-index.html 文件是整个游戏的启动文件，该文件非常重要，一旦删除，游戏将无法启动。
-
-assets/www/js 是 JS 脚本存放的地方，里面有运行库文件、JS 脚本插件，和注册插件的文件。
-plugins.js 是注册插件的文件，该目录下其他文件我还不清楚。
-
-assets/www/js/libs 是运行库文件，目前我还不知道该怎么改。
-assets/www/js/plugins 是放插件的地方，可以编写一些插件放到该目录，然后在上一级文件夹中的 plugins.js 中启用它。
-
-assets/www/lang 是存放语言文件的地方，目前有世界主流语言、萌猫语（中文、英文）（部分语言不完善），对应插件是 my_MultLang.js，所以如果要新加入语言要先修改这个插件！
-assets/www/data 是存放地图、物品等文件的地方。
-assets/www/movies 是存放加载动画的地方，对应 IntroVideo.js。
-assets/www/fonts 是存放字体文件的地方。
-assets/www/img 是存放该游戏所有图片的地方。
-
-assets/www/img/system 是存放 UI 界面纹理、游戏加载的图片，其中 window.png 很重要，不能对它进行修改。
-assets/www/img/title 是存放主菜单背景图的地方，名为 title.png，该目录下还有另一个图片文件，里面只有一个红色像素点，目前还不知道这是干什么用的。
-assets/www/img/characters 是存放人物立绘和物品立绘的地方。
-assets/www/img/parallaxes 是存放背景图的地方。
-assets/www/img/pictures 是存放怪物的立绘的地方。
-
-assets/www/audio/bgm 是存放游戏背景音乐的地方。
-assets/www/audio/bgs 纯占位（因为代码一直调用它，所以我们创建了这个目录）。
-assets/www/audio/me 存放一些游戏音效。
-assets/www/audio/se 存放一些背景音效。
+- assets/www/ 这个路径是整个游戏的根目录，存放着：加载动画、图片文件、音频文件、JS 脚本、地图文件，以及 index.html 文件和语言文件。
+- index.html 文件是整个游戏的启动文件，该文件非常重要，一旦删除，游戏将无法启动。
+- assets/www/js 是 JS 脚本存放的地方，里面有运行库文件、JS 脚本插件，和注册插件的文件。
+- plugins.js 是注册插件的文件，该目录下其他文件我还不清楚。
+- assets/www/js/libs 是运行库文件，目前我还不知道该怎么改。
+- assets/www/js/plugins 是放插件的地方，可以编写一些插件放到该目录，然后在上一级文件夹中的 plugins.js 中启用它。
+- assets/www/lang 是存放语言文件的地方，目前有世界主流语言、萌猫语（中文、英文）（部分语言不完善），对应插件是 my_MultLang.js，所以如果要新加入语言要先修改这个插件！
+- assets/www/data 是存放地图、物品等文件的地方。
+- assets/www/movies 是存放加载动画的地方，对应 IntroVideo.js。
+- assets/www/fonts 是存放字体文件的地方。
+- assets/www/img 是存放该游戏所有图片的地方。
+- assets/www/img/system 是存放 UI 界面纹理、游戏加载的图片，其中 window.png 很重要，不能对它进行修改。
+- assets/www/img/title 是存放主菜单背景图的地方，名为 title.png，该目录下还有另一个图片文件，里面只有一个红色像素点，目前还不知道这是干什么用的。
+- assets/www/img/characters 是存放人物立绘和物品立绘的地方。
+- assets/www/img/parallaxes 是存放背景图的地方。
+- assets/www/img/pictures 是存放怪物的立绘的地方。
+- assets/www/audio/bgm 是存放游戏背景音乐的地方。
+- assets/www/audio/bgs 纯占位（因为代码一直调用它，所以我们创建了这个目录）。
+- assets/www/audio/me 存放一些游戏音效。
+- assets/www/audio/se 存放一些背景音效。
 
 ## 开发人员
 - 衔梓屋（Xianziwu556）：主要规划（其实他是个13岁的小孩）
@@ -70,3 +66,17 @@ assets/www/audio/se 存放一些背景音效。
 - AI：
   - 豆包：帮写代码
   - DeepSeek：帮写代码
+## 游戏版本
+- MineArchive 1.0.0
+    - ——游戏发布
+- MineArchive 1.0.1
+    - ——修复选择完语言后，下次启动游戏后仍显示游戏默认语言（简体中文）
+    - ——添加第一次进入游戏时，选择语言界面
+ - MineArchive 1.0.2(SNAPSHOT VERSION)
+    * <!> 此版本为测试版本!
+    - ——现在在原版崩溃界面可以看到崩溃日志
+    - ——现在在"/storage/emulated/0/MT2/logs/"路径下可以看到dex初始化日志
+       * <!>该功能并不完善，如果你想查看游戏是因为什么崩溃的，我并不建议你查看这个，只能算作我开发游戏时不小心用MT管理器加入了这个功能
+    - ——新加入导出、导入存档功能
+       * <!>此功能为测试功能(由于原版引擎太老，所以我们还需要一点时间，目前这个功能是半成品，不能确保每次导出存档和导入存档都能成功)
+ 
